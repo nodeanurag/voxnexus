@@ -1,0 +1,32 @@
+# Gated model weights. Download from Hugging Face. Do not republish.
+models/
+
+# Voice recordings
+audio/
+
+# Transcripts and screenshots from the local test
+results/
+evidence/
+
+# Prebuilt CLI, DLLs, and release archives
+tools/
+
+# Campaign notes (email, fee, portal)
+brief.md
+plan.md
+
+# Secrets and bulky downloads
+.env
+*.env
+*token*
+*.wav
+*.mp3
+*.m4a
+*.mnn
+*.onnx
+*.gguf
+*.dll
+*.exe
+*.zip
+*.tar.gz
+*.7z
